@@ -1,0 +1,122 @@
+{
+  "$id": "https://akenza.io/vega/vegapulseAirCellular/system.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "processingType": "uplink_decoder",
+  "topic": "system",
+  "title": "System",
+  "properties": {
+    "dtmId": {
+      "title": "DTM ID",
+      "description": "Device type manager ID (hex)",
+      "type": "string",
+      "hideFromKpis": true
+    },
+    "manufacturerId": {
+      "title": "Manufacturer ID",
+      "description": "Manufacturer ID (hex)",
+      "type": "string",
+      "hideFromKpis": true
+    },
+    "deviceActivated": {
+      "title": "Device activated",
+      "description": "True if the device is activated",
+      "type": "boolean",
+      "hideFromKpis": true
+    },
+    "activeWeekdays": {
+      "title": "Active weekdays",
+      "description": "Weekdays on which the device takes measurements",
+      "type": "object",
+      "hideFromKpis": true
+    },
+    "startTime": {
+      "title": "Start time",
+      "description": "Start of the daily measurement window",
+      "unit": "min",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2047,
+      "hideFromKpis": true
+    },
+    "endTime": {
+      "title": "End time",
+      "description": "End of the daily measurement window",
+      "unit": "min",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2047,
+      "hideFromKpis": true
+    },
+    "sampleInterval": {
+      "title": "Sample interval",
+      "description": "Measurement interval",
+      "unit": "min",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2047,
+      "hideFromKpis": true
+    },
+    "sendInterval": {
+      "title": "Send interval",
+      "description": "Transmission interval",
+      "unit": "min",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2047,
+      "hideFromKpis": true
+    },
+    "softwareVersion": {
+      "title": "Software version",
+      "description": "Software version",
+      "type": "string",
+      "hideFromKpis": true
+    },
+    "simId": {
+      "title": "SIM ID",
+      "description": "SIM card ID (ICCID, hex)",
+      "type": "string",
+      "hideFromKpis": true
+    },
+    "deviceName": {
+      "title": "Device name",
+      "description": "Device name",
+      "type": "string",
+      "hideFromKpis": true
+    },
+    "deviceTag": {
+      "title": "Device tag",
+      "description": "Device tag",
+      "type": "string",
+      "hideFromKpis": true
+    },
+    "scaleMin": {
+      "title": "Scale min",
+      "description": "Minimum of the scaled value range",
+      "type": "number",
+      "hideFromKpis": true
+    },
+    "scaleMax": {
+      "title": "Scale max",
+      "description": "Maximum of the scaled value range",
+      "type": "number",
+      "hideFromKpis": true
+    }
+  },
+  "required": [
+    "dtmId",
+    "manufacturerId",
+    "deviceActivated",
+    "activeWeekdays",
+    "startTime",
+    "endTime",
+    "sampleInterval",
+    "sendInterval",
+    "softwareVersion",
+    "simId",
+    "deviceName",
+    "deviceTag",
+    "scaleMin",
+    "scaleMax"
+  ]
+}

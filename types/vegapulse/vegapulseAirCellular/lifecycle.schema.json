@@ -1,0 +1,49 @@
+{
+  "$id": "https://akenza.io/vega/vegapulseAirCellular/lifecycle.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "processingType": "uplink_decoder",
+  "topic": "lifecycle",
+  "title": "Lifecycle",
+  "properties": {
+    "changeCounter": {
+      "title": "Change counter",
+      "description": "Incremented each time the device configuration changes",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535,
+      "hideFromKpis": true
+    },
+    "radio": {
+      "title": "Radio",
+      "description": "Radio information byte",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 255,
+      "hideFromKpis": true
+    },
+    "namurStatus": {
+      "title": "NAMUR status",
+      "description": "NAMUR NE 107 device status",
+      "type": "string",
+      "enum": [
+        "NONE",
+        "GOOD",
+        "FUNCTION_CHECK",
+        "MAINTENANCE_REQUEST",
+        "OUT_OF_SPECIFICATION",
+        "FAILURE"
+      ],
+      "hideFromKpis": true
+    },
+    "batteryLevel": {
+      "$ref": "https://raw.githubusercontent.com/akenza-io/device-type-library/main/data-models/device/schema.json#/$defs/batteryLevel/percent"
+    }
+  },
+  "required": [
+    "changeCounter",
+    "radio",
+    "namurStatus",
+    "batteryLevel"
+  ]
+}
