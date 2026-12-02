@@ -18,7 +18,7 @@
     "system"
   ],
   "encoding": "HEX",
-  "connectivity": "CoAP",
+  "connectivity": "NB-IOT",
   "useCases": [
     "Fill Level Monitoring"
   ],
@@ -35,6 +35,6 @@
     "bulk solids",
     "GPS",
     "temperature",
-    "Cellular"
+    "NB-IOT"
   ]
 }

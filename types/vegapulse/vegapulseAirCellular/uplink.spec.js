@@ -127,8 +127,8 @@ describe("Vegapulse Air NB-IoT", () => {
           tuesday: true,
           monday: true,
         });
-        assert.equal(value.data.startTime, 0);
-        assert.equal(value.data.endTime, 1439);
+        assert.equal(value.data.startTime, '00:00');
+        assert.equal(value.data.endTime, "23:59");
         assert.equal(value.data.sampleInterval, 15);
         assert.equal(value.data.sendInterval, 15);
         assert.equal(value.data.softwareVersion, "2.2.1");

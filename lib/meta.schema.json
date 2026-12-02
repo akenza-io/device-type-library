@@ -155,8 +155,7 @@
         "MQTT",
         "HTTP",
         "NB-IOT",
-        "MIOTY",
-        "CoAP"
+        "MIOTY"
       ],
       "examples": [
         "LORA"

@@ -33,19 +33,11 @@
     "startTime": {
       "title": "Start time",
       "description": "Start of the daily measurement window",
-      "unit": "min",
-      "type": "integer",
-      "minimum": 0,
-      "maximum": 2047,
       "hideFromKpis": true
     },
     "endTime": {
       "title": "End time",
       "description": "End of the daily measurement window",
-      "unit": "min",
-      "type": "integer",
-      "minimum": 0,
-      "maximum": 2047,
       "hideFromKpis": true
     },
     "sampleInterval": {

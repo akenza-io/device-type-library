@@ -186,8 +186,10 @@ function consume(event) {
       system.activeWeekdays.tuesday = !!Bits.bitsToUnsigned(bits.substring(117, 118));
       system.activeWeekdays.monday = !!Bits.bitsToUnsigned(bits.substring(118, 119));
 
-      system.startTime = Bits.bitsToUnsigned(bits.substring(119, 130));
-      system.endTime = Bits.bitsToUnsigned(bits.substring(130, 141));
+      let startTime = Bits.bitsToUnsigned(bits.substring(119, 130)); // Minutes since 00:00
+      system.startTime = String(Math.floor(startTime / 60)).padStart(2, "0") + ":" + String(Math.floor(startTime % 60)).padStart(2, "0");
+      let endTime = Bits.bitsToUnsigned(bits.substring(130, 141));
+      system.endTime = String(Math.floor(endTime / 60)).padStart(2, "0") + ":" + String(Math.floor(endTime % 60)).padStart(2, "0");
       system.sampleInterval = Bits.bitsToUnsigned(bits.substring(141, 152));
       // Unused 5
       system.sendInterval = Bits.bitsToUnsigned(bits.substring(157, 168));
