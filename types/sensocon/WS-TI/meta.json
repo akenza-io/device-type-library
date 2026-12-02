@@ -1,0 +1,33 @@
+{
+  "name": "DataSling Series WS-TI",
+  "version": "1.0.0",
+  "manufacturer": "Sensocon",
+  "url": "https://sensocon.com/series-ws-wireless-temperature-sensor-tpe-probe.html",
+  "description": "Battery-powered LoRaWAN thermistor temperature sensors (Series WS-TI). WS-TI01 uses a thermoplastic (TPE) probe sheath and WS-TI02 uses a 304 stainless steel sheath. For cold chain, HVAC and industrial monitoring.",
+  "author": "Sensocon, Inc.",
+  "loraDeviceClass": "A",
+  "availableSensors": ["Temperature"],
+  "outputTopics": ["default", "lifecycle", "downlink"],
+  "encoding": "HEX",
+  "connectivity": "LORA",
+  "useCases": [
+    "Cold Chain & Temperature Compliance",
+    "Condition Monitoring",
+    "Indoor Air Quality & Comfort"
+  ],
+  "keywords": [
+    "Sensocon",
+    "DataSling",
+    "Series WS",
+    "WS-TI",
+    "TI01",
+    "TI02",
+    "thermistor",
+    "temperature",
+    "cold chain",
+    "HVAC",
+    "BACnet",
+    "BMS",
+    "LoRaWAN"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "DataSling Series WS-AI",
+  "version": "1.0.0",
+  "manufacturer": "Sensocon",
+  "url": "https://sensocon.com/series-ws-wireless-current-sensor.html",
+  "description": "Battery-powered LoRaWAN analog current sensor (WS-AI01). Measures a 4\u201320 mA input. For HVAC, industrial transmitters and building automation.",
+  "author": "Sensocon, Inc.",
+  "loraDeviceClass": "A",
+  "availableSensors": ["Current"],
+  "outputTopics": ["default", "lifecycle", "downlink"],
+  "encoding": "HEX",
+  "connectivity": "LORA",
+  "useCases": [
+    "Building Automation & Control",
+    "Condition Monitoring",
+    "Energy & Utility Metering"
+  ],
+  "keywords": [
+    "Sensocon",
+    "DataSling",
+    "Series WS",
+    "WS-AI",
+    "AI01",
+    "4-20 mA",
+    "analog current",
+    "HVAC",
+    "BACnet",
+    "BMS",
+    "LoRaWAN"
+  ]
+}

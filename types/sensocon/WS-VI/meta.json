@@ -1,0 +1,31 @@
+{
+  "name": "DataSling Series WS-VI",
+  "version": "1.0.0",
+  "manufacturer": "Sensocon",
+  "url": "https://sensocon.com/series-ws-wireless-voltage-sensor.html",
+  "description": "Battery-powered LoRaWAN analog voltage sensor (WS-VI01). Measures a 0\u201310 VDC input. For HVAC, industrial transmitters and building automation.",
+  "author": "Sensocon, Inc.",
+  "loraDeviceClass": "A",
+  "availableSensors": ["Voltage"],
+  "outputTopics": ["default", "lifecycle", "downlink"],
+  "encoding": "HEX",
+  "connectivity": "LORA",
+  "useCases": [
+    "Building Automation & Control",
+    "Condition Monitoring",
+    "Energy & Utility Metering"
+  ],
+  "keywords": [
+    "Sensocon",
+    "DataSling",
+    "Series WS",
+    "WS-VI",
+    "VI01",
+    "0-10 VDC",
+    "analog voltage",
+    "HVAC",
+    "BACnet",
+    "BMS",
+    "LoRaWAN"
+  ]
+}

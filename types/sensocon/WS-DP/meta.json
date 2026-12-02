@@ -1,0 +1,34 @@
+{
+  "name": "DataSling Series WS-DP",
+  "version": "1.0.0",
+  "manufacturer": "Sensocon",
+  "url": "https://sensocon.com/series-ws-dp-wireless-differential-pressure-sensors.html",
+  "description": "Battery-powered LoRaWAN differential pressure sensors (Series WS-DP, models DP01\u2013DP15). Each model measures differential pressure in in. WC. For HVAC, cleanrooms, filter monitoring and pharmaceutical applications.",
+  "author": "Sensocon, Inc.",
+  "loraDeviceClass": "A",
+  "availableSensors": ["Differential Pressure"],
+  "outputTopics": ["default", "lifecycle", "downlink"],
+  "encoding": "HEX",
+  "connectivity": "LORA",
+  "useCases": [
+    "Indoor Air Quality & Comfort",
+    "Condition Monitoring",
+    "Building Automation & Control"
+  ],
+  "keywords": [
+    "Sensocon",
+    "DataSling",
+    "Series WS",
+    "WS-DP",
+    "DP01",
+    "DP15",
+    "differential pressure",
+    "in. WC",
+    "HVAC",
+    "BACnet",
+    "BMS",
+    "cleanroom",
+    "filter monitoring",
+    "LoRaWAN"
+  ]
+}

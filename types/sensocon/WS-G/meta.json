@@ -1,0 +1,31 @@
+{
+  "name": "DataSling Series WS-G",
+  "version": "1.0.0",
+  "manufacturer": "Sensocon",
+  "url": "https://sensocon.com/series-ws-g-wireless-gauge-pressure-sensor.html",
+  "description": "Battery-powered LoRaWAN gauge pressure sensors (Series WS-G, models G005\u2013G1K0). Each model measures gauge pressure in PSI with a 1/4 in. NPT male process connection. For industrial and HVAC monitoring.",
+  "author": "Sensocon, Inc.",
+  "loraDeviceClass": "A",
+  "availableSensors": ["Gauge Pressure"],
+  "outputTopics": ["default", "lifecycle", "downlink"],
+  "encoding": "HEX",
+  "connectivity": "LORA",
+  "useCases": [
+    "Condition Monitoring",
+    "Building Automation & Control",
+    "Energy & Utility Metering"
+  ],
+  "keywords": [
+    "Sensocon",
+    "DataSling",
+    "Series WS",
+    "WS-G",
+    "gauge pressure",
+    "PSI",
+    "HVAC",
+    "BACnet",
+    "BMS",
+    "industrial",
+    "LoRaWAN"
+  ]
+}

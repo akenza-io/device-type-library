@@ -1,0 +1,33 @@
+{
+  "name": "DataSling Series WS-CI",
+  "version": "1.0.0",
+  "manufacturer": "Sensocon",
+  "url": "https://sensocon.com/series-ws-wireless-contact-sensor.html",
+  "description": "Battery-powered LoRaWAN dry contact sensor (WS-CI01). Reports OPEN or CLOSED. A closed contact triggers a transmission. For door, alarm and equipment status monitoring.",
+  "author": "Sensocon, Inc.",
+  "loraDeviceClass": "A",
+  "availableSensors": ["Contact"],
+  "outputTopics": ["default", "lifecycle", "downlink"],
+  "encoding": "HEX",
+  "connectivity": "LORA",
+  "useCases": [
+    "Safety & Security",
+    "Building Automation & Control",
+    "Condition Monitoring"
+  ],
+  "keywords": [
+    "Sensocon",
+    "DataSling",
+    "Series WS",
+    "WS-CI",
+    "CI01",
+    "contact",
+    "dry contact",
+    "door",
+    "alarm",
+    "HVAC",
+    "BACnet",
+    "BMS",
+    "LoRaWAN"
+  ]
+}
