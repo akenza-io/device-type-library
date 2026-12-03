@@ -1,0 +1,40 @@
+{
+  "name": "VEGAPULS Air Cellular",
+  "version": "1.0.0",
+  "manufacturer": "Vega",
+  "url": "https://www.vega.com/en-us/products/product-catalog/level/radar/vegapuls-air-23",
+  "description": "Autonomous radar level sensor for non-contact measurement of liquids and bulk solids. Transmits distance, fill level, temperature and position data via cell connectivity.",
+  "author": "Akenza AG",
+  "firmwareVersion": "V1.0.0",
+  "availableSensors": [
+    "Temperature",
+    "Distance",
+    "GPS"
+  ],
+  "outputTopics": [
+    "default",
+    "gps",
+    "lifecycle",
+    "system"
+  ],
+  "encoding": "HEX",
+  "connectivity": "NB-IOT",
+  "useCases": [
+    "Fill Level Monitoring"
+  ],
+  "keywords": [
+    "Vega",
+    "VEGAPULS",
+    "VEGAPULS Air",
+    "radar level",
+    "fill level",
+    "non-contact",
+    "IBC",
+    "tank level",
+    "liquids",
+    "bulk solids",
+    "GPS",
+    "temperature",
+    "NB-IOT"
+  ]
+}
