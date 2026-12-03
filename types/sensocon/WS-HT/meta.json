@@ -1,0 +1,33 @@
+{
+  "name": "DataSling Series WS-HT",
+  "version": "1.0.0",
+  "manufacturer": "Sensocon",
+  "url": "https://sensocon.com/series-ws-wireless-humidity-temperature-sensor.html",
+  "description": "Battery-powered LoRaWAN humidity and temperature sensors (Series WS-HT). WS-HT02 has an integral probe and WS-HT03 has a remote probe on a 1 m cable. For indoor air quality, HVAC and pharmaceutical monitoring.",
+  "author": "Sensocon, Inc.",
+  "loraDeviceClass": "A",
+  "availableSensors": ["Humidity", "Temperature"],
+  "outputTopics": ["default", "lifecycle", "downlink"],
+  "encoding": "HEX",
+  "connectivity": "LORA",
+  "useCases": [
+    "Indoor Air Quality & Comfort",
+    "Cold Chain & Temperature Compliance",
+    "Condition Monitoring"
+  ],
+  "keywords": [
+    "Sensocon",
+    "DataSling",
+    "Series WS",
+    "WS-HT",
+    "HT02",
+    "HT03",
+    "humidity",
+    "temperature",
+    "HVAC",
+    "BACnet",
+    "BMS",
+    "indoor air quality",
+    "LoRaWAN"
+  ]
+}

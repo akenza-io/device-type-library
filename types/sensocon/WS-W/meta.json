@@ -1,0 +1,32 @@
+{
+  "name": "DataSling Series WS-W",
+  "version": "1.0.0",
+  "manufacturer": "Sensocon",
+  "url": "https://sensocon.com/series-ws-w-wireless-wet-wet-differential-presure-sensors.html",
+  "description": "Battery-powered LoRaWAN wet/wet differential pressure sensors (Series WS-W, models W005\u2013W100). Each model measures wet/wet differential pressure in PSI with a 1/4 in. NPT male process connection. For HVAC and industrial monitoring.",
+  "author": "Sensocon, Inc.",
+  "loraDeviceClass": "A",
+  "availableSensors": ["Differential Pressure"],
+  "outputTopics": ["default", "lifecycle", "downlink"],
+  "encoding": "HEX",
+  "connectivity": "LORA",
+  "useCases": [
+    "Condition Monitoring",
+    "Building Automation & Control",
+    "Energy & Utility Metering"
+  ],
+  "keywords": [
+    "Sensocon",
+    "DataSling",
+    "Series WS",
+    "WS-W",
+    "wet/wet",
+    "differential pressure",
+    "PSI",
+    "HVAC",
+    "BACnet",
+    "BMS",
+    "industrial",
+    "LoRaWAN"
+  ]
+}

@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file.
 
+# [1.104.0] - 2026-12-02
+
+### Added
+
+- Sensocon - DataSling Series WS-DP
+- Sensocon - DataSling Series WS-HT
+- Sensocon - DataSling Series WS-G
+- Sensocon - DataSling Series WS-W
+- Sensocon - DataSling Series WS-TI
+- Sensocon - DataSling Series WS-AI
+- Sensocon - DataSling Series WS-VI
+- Sensocon - DataSling Series WS-CI
+
+### Changed
+
+- Sensocon DataSling Series WM: updated device photo
+
+### Removed
+
+- Sensocon - DataSling Series WS (replaced by the eight family types above)
+
 # [1.103.0] - 2026-11-26
 
 ### Added

@@ -8,7 +8,7 @@ import { fileURLToPath } from "url";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
-describe("Sensocon DataSling Series WS Uplink", () => {
+describe("Sensocon DataSling Series WS-TI Uplink", () => {
   let defaultSchema = null;
   let lifecycleSchema = null;
   let consume = null;
