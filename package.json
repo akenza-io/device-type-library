@@ -25,6 +25,7 @@
     "glob": "^13.0.6",
     "globals": "^17.13.0",
     "hex": "file:lib/hex",
+    "hart": "file:lib/hart",
     "js-yaml": ">=5.5.0",
     "jsonschema": "^1.5.0",
     "mocha": "^12.0.3",
