@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+# [1.105.0] - 2026-12-16
+
+### Added
+
+- Safora - Fence Shield
+
 # [1.104.0] - 2026-12-02
 
 ### Added

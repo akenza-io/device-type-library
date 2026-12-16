@@ -1,0 +1,22 @@
+{
+  "$id": "https://akenza.io/safora/fence-shield/motion.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "processingType": "uplink_decoder",
+  "topic": "motion",
+  "title": "Motion",
+  "properties": {
+    "type": {
+      "title": "Message type",
+      "description": "Always 'motion' for FPort 15. Indicates a tamper or motion event detected by the accelerometer.",
+      "type": "string",
+      "enum": ["motion"]
+    },
+    "version": {
+      "title": "Codec version",
+      "description": "Firmware codec version string embedded in the uplink payload.",
+      "type": "string"
+    }
+  },
+  "required": ["type", "version"]
+}

@@ -1,0 +1,128 @@
+{
+  "$id": "https://akenza.io/safora/fence-shield/parameter.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "processingType": "uplink_decoder",
+  "topic": "parameter",
+  "title": "Parameter",
+  "properties": {
+    "type": {
+      "title": "Message type",
+      "description": "Always 'parameter_report' for FPort 16.",
+      "type": "string",
+      "enum": ["parameter_report"]
+    },
+    "measureIntervalDs": {
+      "title": "Measure interval",
+      "description": "Fence voltage sampling interval in deciseconds (multiply by 10 for seconds). Default 6 = 60 s.",
+      "type": "integer",
+      "unit": "ds",
+      "minimum": 1,
+      "maximum": 255
+    },
+    "hbDivisor": {
+      "title": "Heartbeat divisor",
+      "description": "Number of measurement cycles between low-priority heartbeat uplinks.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 255
+    },
+    "confirmedHbDivisor": {
+      "title": "Confirmed heartbeat divisor",
+      "description": "Number of heartbeat cycles between confirmed (acknowledged) uplinks.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 255
+    },
+    "fenceTrigger": {
+      "title": "Fence trigger threshold",
+      "description": "Fence voltage below which a fence_low alert is triggered, in V.",
+      "type": "integer",
+      "unit": "V"
+    },
+    "fenceUntrigger": {
+      "title": "Fence untrigger threshold",
+      "description": "Fence voltage above which a fence_low alert is cleared, in V.",
+      "type": "integer",
+      "unit": "V"
+    },
+    "lowBatTrigger": {
+      "title": "Low battery trigger threshold",
+      "description": "Battery voltage below which a low battery condition is triggered, in mV.",
+      "type": "integer",
+      "unit": "mV"
+    },
+    "lowBatUntrigger": {
+      "title": "Low battery untrigger threshold",
+      "description": "Battery voltage above which the low battery condition is cleared, in mV.",
+      "type": "integer",
+      "unit": "mV"
+    },
+    "motionEnabled": {
+      "title": "Motion detection enabled",
+      "description": "Whether the accelerometer wake-on-motion tamper detection is active.",
+      "type": "boolean"
+    },
+    "fencePulseMs": {
+      "title": "Fence pulse duration",
+      "description": "Expected minimum energizer pulse width in ms. Used to validate measurements.",
+      "type": "integer",
+      "unit": "ms"
+    },
+    "fenceEarlyStopMs": {
+      "title": "Fence early stop duration",
+      "description": "Early-stop threshold in ms: if a pulse is detected before this time the measurement is discarded.",
+      "type": "integer",
+      "unit": "ms"
+    },
+    "fenceLowCount": {
+      "title": "Fence low count",
+      "description": "Number of consecutive below-threshold samples required before a fence_low alert is raised.",
+      "type": "integer",
+      "minimum": 0
+    },
+    "imuWomThreshold": {
+      "title": "IMU wake-on-motion threshold",
+      "description": "Accelerometer wake-on-motion threshold value.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 255
+    },
+    "imuWomDuration": {
+      "title": "IMU wake-on-motion duration",
+      "description": "Accelerometer wake-on-motion duration value.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 255
+    },
+    "txPowerDbm": {
+      "title": "TX power ceiling",
+      "description": "Maximum conducted transmit power in dBm. Default 11.",
+      "type": "integer",
+      "unit": "dBm"
+    },
+    "firmwareVersion": {
+      "title": "Firmware version",
+      "description": "Device firmware version string reported by the device (e.g. V1.4.0).",
+      "type": "string"
+    }
+  },
+  "required": [
+    "type",
+    "measureIntervalDs",
+    "hbDivisor",
+    "confirmedHbDivisor",
+    "fenceTrigger",
+    "fenceUntrigger",
+    "lowBatTrigger",
+    "lowBatUntrigger",
+    "motionEnabled",
+    "fencePulseMs",
+    "fenceEarlyStopMs",
+    "fenceLowCount",
+    "imuWomThreshold",
+    "imuWomDuration",
+    "txPowerDbm",
+    "firmwareVersion"
+  ]
+}

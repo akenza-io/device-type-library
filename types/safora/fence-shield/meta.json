@@ -1,0 +1,28 @@
+{
+  "name": "Fence Shield",
+  "version": "1.0.0",
+  "manufacturer": "Safora Technologies B.V.",
+  "url": "https://www.safora-tech.com/safora-fence-shield",
+  "description": "Solar-powered LoRaWAN sensor for monitoring electric fences. Measures electric fence voltage and detects voltage-related faults (cuts, drops, short circuits).",
+  "author": "Safora Technologies B.V.",
+  "firmwareVersion": "V1.4.0",
+  "loraDeviceClass": "A",
+  "availableSensors": ["Voltage", "Battery", "Accelerometer"],
+  "outputTopics": ["default", "lifecycle", "motion", "parameter", "downlink"],
+  "encoding": "HEX",
+  "connectivity": "LORA",
+  "useCases": [
+    "Smart Agriculture",
+    "Safety & Security"
+  ],
+  "keywords": [
+    "Safora",
+    "Fence Shield",
+    "electric fence",
+    "voltage",
+    "agriculture",
+    "conservation",
+    "LoRaWAN",
+    "solar"
+  ]
+}
