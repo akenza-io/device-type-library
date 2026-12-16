@@ -1,0 +1,27 @@
+{
+  "$id": "https://akenza.io/safora/fence-shield/default.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "processingType": "uplink_decoder",
+  "topic": "default",
+  "title": "Default",
+  "properties": {
+    "type": {
+      "title": "Message type",
+      "description": "Uplink message type derived from LoRaWAN FPort.",
+      "type": "string",
+      "enum": ["heartbeat_high", "heartbeat_low", "fence_high", "fence_low"]
+    },
+    "voltage": {
+      "$ref": "https://raw.githubusercontent.com/akenza-io/device-type-library/main/data-models/electricity/schema.json#/$defs/voltage/volt",
+      "title": "Fence voltage",
+      "description": "Electric fence voltage in V, derived from the ADC measurement via divider scale."
+    },
+    "version": {
+      "title": "Codec version",
+      "description": "Firmware codec version string embedded in the uplink payload.",
+      "type": "string"
+    }
+  },
+  "required": ["type", "voltage", "version"]
+}
